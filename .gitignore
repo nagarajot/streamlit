@@ -1,0 +1,7 @@
+myenv\.gitignore
+myenv\etc
+myenv\Include
+myenv\Lib
+myenv\pyvenv.cfg
+myenv\Scripts
+myenv\share
